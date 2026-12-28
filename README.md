@@ -8,7 +8,7 @@ Lidar navigation for a Unitree G1 humanoid. I tap a point on the robot's map, an
 
 ## My part
 
-I am a Research Assistant at the Human-Centered Computing (HCC) Lab, German Jordanian University, and the sole developer of navigation and lidar on its Unitree G1 team. That covers everything between the lidar and the walking command: perception, mapping, localisation, planning, the web page I steer it from, the simulations and the tests on the robot.
+I am a Research Assistant at the Human-Centered Computing (HCC) Lab, German Jordanian University, responsible for navigation and lidar on its Unitree G1 team. That covers everything between the lidar and the walking command: perception, mapping, localisation, planning, the web page I steer it from, the simulations and the tests on the robot.
 
 Unitree's own controller does the balance and the steps. My code tells it how fast to walk and where.
 
@@ -19,7 +19,7 @@ The code is private, so this page shows what it does.
 1. **See.** Each lidar point is sorted into floor, obstacle or the robot's own body. The torso IMU corrects for the sway of walking.
 2. **Find itself.** A particle filter compares the lidar with a saved map of the room and works out where the robot is, without being told where it starts.
 3. **Watch people.** People are tracked in the lidar points, and the robot predicts where each one will be over the next 2 seconds.
-4. **Plan.** Dijkstra routing finds the way across the map. Several times a second, a local planner scores a set of short paths for clearance, progress and the people nearby, and takes the best one. The robot steers around people instead of stopping for them.
+4. **Plan.** Dijkstra routing finds the way across the map. Several times a second, a local planner scores a set of short paths for clearance, progress and the people nearby, and takes the best one. The robot can steer around people, and stops when no path is free.
 5. **Stay safe.** Every command is slowed down if the robot could not stop in time. It walks at 0.5 m/s at most, and only while a person holds a button on the remote. Letting go stops it.
 
 ## Results
