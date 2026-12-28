@@ -2,9 +2,9 @@
 
 Lidar navigation for a Unitree G1 humanoid. I tap a point on the robot's map, and it walks there on its own, around obstacles and people.
 
-[![The robot in the lab, beside the same walk in 3D](g1-walk-to-point.gif)](g1-walk-to-point.mp4)
+[![The robot in the lab, beside the same walk in 3D](g1-walk-to-point.gif)](https://bassamalsabbagh.vercel.app/media/video/g1-walk-to-point.mp4)
 
-**[Watch the full video](g1-walk-to-point.mp4)** (44 s, no sound). Left: the real robot, filmed on 15 December 2026 in real time. Right: the same walk in 3D, drawn from the robot's own log. The orange line is where it walked, the white ring is the goal. It stopped 0.4 m from it.
+**[Watch the full video](https://bassamalsabbagh.vercel.app/media/video/g1-walk-to-point.mp4)** (44 s, no sound). Left: the real robot, filmed on 15 December 2026 in real time. Right: the same walk in 3D, drawn from the robot's own log. The orange line is where it walked, the white ring is the goal. It stopped 0.4 m from it.
 
 ## My part
 
