@@ -28,13 +28,13 @@ The code is private, so this page shows what it does.
 |---|---|
 | Walks to a goal, real robot (3–15 Dec 2026) | **24 of 31** arrived |
 | Of those, walks to a point on a saved map | **7 of 8** arrived |
-| Walks among moving people, in simulation | **312 of 312** arrived without contact |
-| Planner time on the robot | **422 ms → under 50 ms** |
+| Randomised walks to map goals, in a custom simulator | **1,051 of 1,081** arrived (97%) |
+| Slowest planner time on the robot | **804 ms → 93 ms** |
 | Automated tests | **250+** |
 
 ## What I learned
 
-- **The biggest speed-up was one setting.** The planner took 422 ms on the robot's computer. Limiting numpy to one thread brought it under 50 ms, about 9 times faster.
+- **The biggest speed-up was one setting.** The planner's slowest plan took 804 ms on the robot's computer. Limiting numpy to one thread brought the slowest down to 93 ms, almost 9 times faster.
 - **A walking robot shakes its own sensor.** The lidar sits in the head and sways with every step, so the points have to be levelled in 25 ms slices before the floor looks flat.
 - **Simulation is not the robot.** The real G1 starts late and keeps moving a little after a stop. I measured both and put them into the simulation and the safety check.
 
