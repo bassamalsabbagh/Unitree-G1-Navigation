@@ -42,7 +42,7 @@ The code is private, so this page shows what it does.
 
 - **On the real robot:** walking to a goal, and to points on a saved map.
 - **Tested in simulation so far:** exploring an unknown room and mapping it.
-- **Next:** the ROS 2 version. It is written and checked on recordings, and has not run on the robot yet.
+- **Next:** the ROS 2 version. It runs in simulation and has not run on the robot yet.
 
 ## Built with
 
